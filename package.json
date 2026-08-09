@@ -12,6 +12,10 @@
   "dependencies": {
     "@astrojs/starlight": "^0.41.7",
     "astro": "^7.1.6",
+    "astro-embed": "^0.13.1",
     "sharp": "^0.35.3"
+  },
+  "allowScripts": {
+    "astro-embed@0.13.1": true
   }
 }
