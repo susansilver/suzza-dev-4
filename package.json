@@ -10,10 +10,10 @@
     "astro": "astro"
   },
   "dependencies": {
-    "@astrojs/starlight": "^0.41.7",
-    "astro": "^7.1.6",
+    "@astrojs/starlight": "^0.43.1",
+    "astro": "^7.4.12",
     "astro-embed": "^0.13.1",
-    "sharp": "^0.35.3"
+    "sharp": "^0.35.5"
   },
   "allowScripts": {
     "astro-embed@0.13.1": true
